@@ -1,1 +1,3 @@
 Welcome to the nlglib wiki!
+
+There have been several requests for information regarding how to run the SimpleNLG server locally. Unfortunately, the XML serialisation library used in SimpleNLG was some private API which Oracle deprecated and it now cannot be compiled on new versions of Java. So I've decided to integrate `pynlg` realiser with `nlglib`. Not sure yet how to do that -- whether to change how `nlglib` handles features or to change how `pynlg` handles features. I've started by adding English to `pynlg` which currently only supports French. I'm happy to take on any feedback regarding handling of features. Stay tuned for version 2.0.
